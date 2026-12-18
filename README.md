@@ -19,10 +19,10 @@ A tiny macOS menu-bar app that gently nudges your mouse every so often, so chat 
 
 ## 安装
 
-1. 到 [Releases](https://github.com/mgitclau/AviaHelper/releases/latest) 下载 `AviaHelper.zip`，解压后把 `AviaHelper.app` 拖到「应用程序」。
+1. 到 [Releases](https://github.com/mgitclau/AviaHelper/releases/latest) 下载 `AviaHelper.dmg`，双击打开，把小豆拖到右边的「Applications」文件夹。
 2. 第一次打开会被 macOS 拦下（没有 Apple 开发者签名）。到 **系统设置 › 隐私与安全性**，在下方点 **仍要打开**。
    或在终端执行：`xattr -dr com.apple.quarantine /Applications/AviaHelper.app`
-3. 点菜单栏的小老鼠 › **检查** › **检查一下** › **去系统设置打开**，在「辅助功能」里打开它。
+3. 打开后会出现小豆的窗口（之后再双击 App 也会叫出来），同时右上角菜单栏会多一只小老鼠。在窗口或菜单栏点 › **检查** › **检查一下** › **去系统设置打开**，在「辅助功能」里打开它。
 4. 点 **画个方块试试**，看到鼠标动了就完成。
 
 > 更新到新版本后，如果鼠标不动了：到「辅助功能」列表里用 **−** 删掉旧的，再重新加一次。

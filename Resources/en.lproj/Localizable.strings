@@ -54,3 +54,4 @@
 "foot.stop" = "Stop";
 "foot.moves" = "Nudged %ld times";
 "foot.quit" = "Quit";
+"welcome.tip" = "Doudou lives in the menu bar at the top right (the little mouse icon). You can also use it right here. Closing this window keeps it running — double-click the app again to bring it back.";

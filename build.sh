@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Build dist/AviaHelper.app (universal) + dist/AviaHelper.zip
+# Build dist/AviaHelper.app (universal) + dist/AviaHelper.zip + dist/AviaHelper.dmg
 set -euo pipefail
 cd "${0:A:h}"
 
@@ -22,5 +22,12 @@ cp -R Resources/*.lproj "$APP/Contents/Resources/"
 
 codesign --force --sign - "$APP"
 ditto -c -k --keepParent "$APP" dist/AviaHelper.zip
+
+echo "▸ dmg"
+STAGE=build/dmg && rm -rf $STAGE && mkdir -p $STAGE
+cp -R "$APP" $STAGE/
+ln -s /Applications "$STAGE/Applications"
+hdiutil create -quiet -volname "Avia's Helper" -srcfolder $STAGE -ov -format UDZO dist/AviaHelper.dmg
 echo "✓ $APP"
 echo "✓ dist/AviaHelper.zip"
+echo "✓ dist/AviaHelper.dmg"
